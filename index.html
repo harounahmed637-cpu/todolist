@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>to do liste persistante</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <link rel="stylesheet" href="./assets/fontawesome-free-7.0.1-web/css/all.min.css">
+    <script src="./assets/js/main.js" type="module"></script>
+</head>
+<body>
+    
+    <header>
+        <div class="hea-cont">
+            <div class="h-logo">
+                <p>todo list taches</p>
+            </div>
+            <div class="h-menu">
+                <ul class="menu">
+                    <li><a class="active" href="./index.html">home</a></li>
+                </ul>
+            </div>
+        </div>
+    </header>
+    <section class="container pt-5">
+        <form action="">
+            <input type="text" class="box-shodow" placeholder="ajouter des taches" required>
+            <button class="btn btn-1"><i  class="fa fa-add"></i></button>
+        </form>
+        <main>
+            <div class="menu">
+                <button class="btn active all" data-filter="all">Toutes</button>
+                <button class="btn notDo" data-filter="not-do">A faire</button>
+                <button class="btn do" data-filter="has-do">faites</button>
+            </div>
+
+            <div class="tasks">
+                
+            </div>
+        </main>
+    </section>
+    <footer>
+        <div>
+            <p>produced by <span>groupe 4 GCI 2025-206.</span></p>
+        </div>
+    </footer>
+
+</body>
+</html>

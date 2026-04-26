@@ -1,0 +1,117 @@
+body{
+    font-family:'calibri';
+    background-color: #fff/*rgb(208, 209, 206)*/;
+    width:500px;
+    margin:0px auto;
+    text-transform:capitalize;
+    position:relative;
+}
+/* mise en forme du menu */
+header{border-bottom:gray 1px solid;}
+.hea-cont{display:flex;justify-content:space-between;/*padding:5px;*/}
+ul.menu{list-style:none;margin:0;padding:0;display:flex;}
+ul.menu li{border-left:gray 1px solid;}
+ul.menu li:hover a{color:#fff;background: rgba(36, 145, 234, 0.899);}
+li a i{font-size:18px;}
+li a.active{color: #fff !important;background:rgba(11, 99, 172, 0.744);}
+li a:hover{color:#fff;background: rgba(36, 145, 234, 0.899);}
+ul.menu li a {
+    text-decoration:none;
+    color: black;
+    height:100%;
+    box-sizing:border-box;
+    display:inline-block;
+    transition:all .2s ease-in-out;
+}
+.hea-cont .h-logo p{margin:0;}
+.hea-cont .h-logo p, .menu li a{padding:10px;}
+/* mise en forme du container */
+.container{
+    display:flex;
+    flex-direction:column;
+    gap:40px;
+    margin-top:20px;
+}
+main{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+main .menu{
+    display:flex;
+    gap:0;
+    width:fit-content;
+    border:1px solid rgb(29, 181, 232);
+    border-radius:5px;
+}
+.menu button{
+    border:none;
+    border-radius:0;
+    border-right:1px solid rgb(29, 181, 232); 
+    background:none;
+    transition:all .2s ease-in-out;
+}
+
+.menu button:hover{
+    color:#fff;
+    background: rgba(36, 145, 234, 0.899);
+}
+.menu button:last-child{border-right: none;}
+main .tasks{
+    border-radius:5px;
+    border:1px solid gray;
+}
+main .tasks form{
+    position:relative;
+    padding:5px;
+    border-bottom:1px solid gray;
+    transition:all .2s ease-in-out;
+}
+input[type="reset"]{
+    position:absolute;
+    top:4px;
+    right:5px;
+    color: rgba(255, 0, 0, 0.606);
+    margin-top:2px;
+    border:none;border-radius: 5px;cursor:pointer;
+    transition:color .2s ease-in-out;
+}
+input[type="reset"]:hover{color:rgb(29, 23, 23)}
+main .tasks form:last-child{
+    border-bottom:none;
+}
+.pt-5 form{display:flex;gap:8px;}
+input[type="text"]{
+    border-radius:5px;
+    border:1px solid;
+    width:80%;
+    padding:3px 7px;
+    color:rgba(15, 2, 2, 0.742)
+}
+.pt-5 form button{width:20%;}
+input[type="text"]:hover, input[type="checkbox"]:hover {
+    box-shadow: 0 0 5px rgb(29, 181, 232);
+    outline:none;
+}
+.btn-1{
+    color:white;
+    background-color: rgba(11, 99, 172, 0.744);
+    border:none;
+    border-radius:5px;
+}
+.btn{
+    padding:4px 5px;
+    cursor:pointer;
+}
+button.active{
+    color:#fff;
+    background: rgba(11, 99, 172, 0.744);
+}
+label{
+    text-transform:capitalize;
+}
+footer div{
+    display:flex;
+    justify-content:center;
+}
+footer div p span{font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif}
